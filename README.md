@@ -31,7 +31,7 @@ Ensure you have the following installed on your system:
 
 1. **Clone the repository** (if you haven't already) or download the source code:
    ```bash
-   git clone https://github.com/yourusername/tic-tac-toe.git
+   git clone git clone https://github.com/yourusername/tic-tac-toe.git
    cd tic-tac-toe
    ```
 
